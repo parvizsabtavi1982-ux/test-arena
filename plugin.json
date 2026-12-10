@@ -1,0 +1,8 @@
+{
+  "name": "3d-kaz",
+  "version": "0.1.0",
+  "description": "3D Kaz: make low-poly 3D explainer videos (blocky characters, flat-shaded sets, HUD counters and italic captions) from a script, rendered to MP4.",
+  "author": { "name": "GrowKaz" },
+  "license": "LicenseRef-3D-Kaz-Free-Use-1.0",
+  "keywords": ["video", "3d", "low-poly", "animation", "explainer", "what-if", "three.js"]
+}
